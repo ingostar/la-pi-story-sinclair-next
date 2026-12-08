@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=L.A. PI Story Room Editor
+Comment=Edit locations, doors and furniture for L.A. PI Story
+Exec=room-editor %f
+Icon=room-editor
+Terminal=false
+Categories=Game;Development;

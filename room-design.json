@@ -1,0 +1,5594 @@
+{
+  "version": 1,
+  "rooms": [
+    {
+      "id": 0,
+      "name": "Detective office",
+      "district": "P.I. office",
+      "variant": 0,
+      "floor": "Oak boards",
+      "wall": "Green paneling",
+      "doors": [
+        2,
+        null,
+        null,
+        1
+      ],
+      "items": [
+        {
+          "model": "bookcase",
+          "x": 7.87,
+          "y": -0.87,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": -0.75,
+          "y": -0.81,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "sofa",
+          "x": -0.48,
+          "y": 5.55,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "office desk",
+          "x": 3.94,
+          "y": 2.7,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 8.91,
+          "y": 8.91,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Records room",
+      "district": "Police station",
+      "variant": 2,
+      "floor": "Oak boards",
+      "wall": "Green paneling",
+      "doors": [
+        3,
+        null,
+        0,
+        null
+      ],
+      "items": [
+        {
+          "model": "bookcase",
+          "x": 0.225,
+          "y": -0.95,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bookcase",
+          "x": 2.425,
+          "y": -0.95,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bookcase",
+          "x": 4.625,
+          "y": -0.95,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": -0.775,
+          "y": 2.7,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": -0.775,
+          "y": 4.3,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "sorting table",
+          "x": 2.78,
+          "y": 1.17,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Switchboard",
+      "district": "P.I. office",
+      "variant": 2,
+      "floor": "Oak boards",
+      "wall": "Blue paneling",
+      "doors": [
+        4,
+        0,
+        null,
+        3
+      ],
+      "items": [
+        {
+          "model": "switchboard",
+          "x": 7.75,
+          "y": -0.85,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "switchboard",
+          "x": -0.85,
+          "y": 7.6,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": -0.775,
+          "y": 0.1,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "sorting table",
+          "x": 7.6,
+          "y": 8.66,
+          "rotation": 0,
+          "weight": 4
+        },
+        {
+          "model": "bar",
+          "x": 3.53,
+          "y": 8.91,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Press archive",
+      "district": "Riverton Post",
+      "variant": 2,
+      "floor": "Concrete slabs",
+      "wall": "Blue paneling",
+      "doors": [
+        5,
+        1,
+        2,
+        null
+      ],
+      "items": [
+        {
+          "model": "papers",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "files",
+          "x": 7.2,
+          "y": -0.74,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "rack",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "desk",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Voss's strongroom",
+      "district": "Mansion",
+      "variant": 3,
+      "floor": "Oak boards",
+      "wall": "Slate paneling",
+      "doors": [
+        null,
+        2,
+        null,
+        5
+      ],
+      "items": [
+        {
+          "model": "safe",
+          "x": 8.32,
+          "y": 3.08,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "chest",
+          "x": -0.81,
+          "y": 7.86,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "files",
+          "x": 2.28,
+          "y": 8.76,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.04,
+          "y": 0.33,
+          "rotation": 0,
+          "weight": 3
+        },
+        {
+          "model": "chest",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": 5.24,
+          "y": 8.82,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Street entrance",
+      "district": "P.I. office",
+      "variant": 1,
+      "floor": "Street paving",
+      "wall": "Open air",
+      "doors": [
+        6,
+        3,
+        4,
+        97
+      ],
+      "items": [
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "brick",
+          "x": 6.47,
+          "y": 6.15,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "bin",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 5
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Building stair",
+      "district": "P.I. office",
+      "variant": 1,
+      "floor": "Oak boards",
+      "wall": "Slate paneling",
+      "doors": [
+        7,
+        5,
+        8,
+        null
+      ],
+      "items": [
+        {
+          "model": "stair",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "banister",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "banister",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 1.55,
+          "y": 4.15,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Night porter",
+      "district": "P.I. office",
+      "variant": 2,
+      "floor": "Oak boards",
+      "wall": "Blue paneling",
+      "doors": [
+        null,
+        6,
+        9,
+        null
+      ],
+      "items": [
+        {
+          "model": "desk",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "bell",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Office landing",
+      "district": "P.I. office",
+      "variant": 3,
+      "floor": "Oak boards",
+      "wall": "Plum paneling",
+      "doors": [
+        9,
+        null,
+        61,
+        6
+      ],
+      "items": [
+        {
+          "model": "bench",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "wardrobe",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Back passage",
+      "district": "P.I. office",
+      "variant": 4,
+      "floor": "Oak boards",
+      "wall": "Warm plaster",
+      "doors": [
+        10,
+        8,
+        68,
+        7
+      ],
+      "items": [
+        {
+          "model": "bench",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "wardrobe",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Brass Anchor",
+      "district": "Brass Anchor",
+      "variant": 0,
+      "floor": "Oak boards",
+      "wall": "Slate paneling",
+      "doors": [
+        11,
+        9,
+        12,
+        28
+      ],
+      "items": [
+        {
+          "model": "grand piano",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "bar",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bottles",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "sofa",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "table",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Private booth",
+      "district": "Brass Anchor",
+      "variant": 1,
+      "floor": "Oak boards",
+      "wall": "Blue paneling",
+      "doors": [
+        null,
+        10,
+        13,
+        null
+      ],
+      "items": [
+        {
+          "model": "sofa",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "table",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Anchor cloakroom",
+      "district": "Brass Anchor",
+      "variant": 2,
+      "floor": "Oak boards",
+      "wall": "Plum paneling",
+      "doors": [
+        13,
+        null,
+        null,
+        10
+      ],
+      "items": [
+        {
+          "model": "mirror",
+          "x": 7.83,
+          "y": 9.11,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "wardrobe",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "stool",
+          "x": 0.72,
+          "y": 6.77,
+          "rotation": 3,
+          "weight": 2
+        },
+        {
+          "model": "lamp",
+          "x": -0.53,
+          "y": -0.6,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "screen",
+          "x": -0.96,
+          "y": 3.32,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "luggage",
+          "x": 3.13,
+          "y": 3.93,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Anchor cellar",
+      "district": "Brass Anchor",
+      "variant": 3,
+      "floor": "Oak boards",
+      "wall": "Warm plaster",
+      "doors": [
+        14,
+        12,
+        81,
+        11
+      ],
+      "items": [
+        {
+          "model": "barrel",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 5
+        },
+        {
+          "model": "rack",
+          "x": -0.02,
+          "y": -0.86,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "barrel",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": -0.28,
+          "y": 8.47,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Brass Lantern",
+      "district": "Brass Lantern",
+      "variant": 0,
+      "floor": "Oak boards",
+      "wall": "Blue paneling",
+      "doors": [
+        15,
+        13,
+        16,
+        null
+      ],
+      "items": [
+        {
+          "model": "grand piano",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bar",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "bottles",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "stool",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 2
+        },
+        {
+          "model": "radio",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Public bar",
+      "district": "Brass Lantern",
+      "variant": 1,
+      "floor": "Oak boards",
+      "wall": "Plum paneling",
+      "doors": [
+        null,
+        14,
+        17,
+        null
+      ],
+      "items": [
+        {
+          "model": "grand piano",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bar",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "stool",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 2
+        },
+        {
+          "model": "bottles",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Bottle store",
+      "district": "Brass Lantern",
+      "variant": 2,
+      "floor": "Oak boards",
+      "wall": "Warm plaster",
+      "doors": [
+        17,
+        null,
+        null,
+        14
+      ],
+      "items": [
+        {
+          "model": "crate",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 2
+        },
+        {
+          "model": "rack",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "cargo_net",
+          "x": 7.17,
+          "y": 4.08,
+          "rotation": 1,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 4.1,
+          "y": 1.62,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Lantern kitchen",
+      "district": "Brass Lantern",
+      "variant": 3,
+      "floor": "Oak boards",
+      "wall": "Green paneling",
+      "doors": [
+        18,
+        16,
+        null,
+        15
+      ],
+      "items": [
+        {
+          "model": "range",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "sink",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "table",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "icebox",
+          "x": 2.45,
+          "y": 6.15,
+          "rotation": 1,
+          "weight": 9
+        },
+        {
+          "model": "prep",
+          "x": 4.1,
+          "y": 1.62,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Blue Note piano club",
+      "district": "Blue Note",
+      "variant": 0,
+      "floor": "Oak boards",
+      "wall": "Plum paneling",
+      "doors": [
+        19,
+        17,
+        20,
+        null
+      ],
+      "items": [
+        {
+          "model": "grand piano",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "stage",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "table",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Bandstand",
+      "district": "Blue Note",
+      "variant": 1,
+      "floor": "Oak boards",
+      "wall": "Warm plaster",
+      "doors": [
+        null,
+        18,
+        21,
+        null
+      ],
+      "items": [
+        {
+          "model": "grand piano",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "stage",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Blue Note office",
+      "district": "Blue Note",
+      "variant": 2,
+      "floor": "Oak boards",
+      "wall": "Green paneling",
+      "doors": [
+        21,
+        null,
+        null,
+        18
+      ],
+      "items": [
+        {
+          "model": "desk",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bell",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Green room",
+      "district": "Blue Note",
+      "variant": 3,
+      "floor": "Oak boards",
+      "wall": "Slate paneling",
+      "doors": [
+        22,
+        20,
+        null,
+        19
+      ],
+      "items": [
+        {
+          "model": "mirror",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "wardrobe",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "stool",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 2
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "screen",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "luggage",
+          "x": 2.05,
+          "y": 2.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "The Lounge",
+      "district": "The Lounge",
+      "variant": 0,
+      "floor": "Oak boards",
+      "wall": "Warm plaster",
+      "doors": [
+        23,
+        21,
+        24,
+        null
+      ],
+      "items": [
+        {
+          "model": "grand piano",
+          "x": 0.21,
+          "y": 0.64,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "sofa",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "cards",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "bar",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": -0.56,
+          "y": 8.62,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Red salon",
+      "district": "The Lounge",
+      "variant": 1,
+      "floor": "Oak boards",
+      "wall": "Green paneling",
+      "doors": [
+        null,
+        22,
+        25,
+        null
+      ],
+      "items": [
+        {
+          "model": "grand piano",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "sofa",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "table",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Card room",
+      "district": "The Lounge",
+      "variant": 2,
+      "floor": "Oak boards",
+      "wall": "Slate paneling",
+      "doors": [
+        25,
+        null,
+        null,
+        22
+      ],
+      "items": [
+        {
+          "model": "grand piano",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "cards",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "chair",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "sofa",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Lounge corridor",
+      "district": "The Lounge",
+      "variant": 3,
+      "floor": "Oak boards",
+      "wall": "Blue paneling",
+      "doors": [
+        26,
+        24,
+        null,
+        23
+      ],
+      "items": [
+        {
+          "model": "bench",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "wardrobe",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Docks",
+      "district": "Docks",
+      "variant": 0,
+      "floor": "Pier decking",
+      "wall": "Open air",
+      "doors": [
+        27,
+        25,
+        28,
+        null
+      ],
+      "items": [
+        {
+          "model": "crate",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 2
+        },
+        {
+          "model": "rope",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "barrel",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "bollard",
+          "x": 2.05,
+          "y": 2.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "cargo_net",
+          "x": 2.45,
+          "y": 6.15,
+          "rotation": 1,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Pier lookout",
+      "district": "Docks",
+      "variant": 1,
+      "floor": "Pier decking",
+      "wall": "Open air",
+      "doors": [
+        30,
+        26,
+        29,
+        null
+      ],
+      "items": [
+        {
+          "model": "crate",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 2
+        },
+        {
+          "model": "rope",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "barrel",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bollard",
+          "x": 6.23,
+          "y": 2.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "rope",
+          "x": 4.1,
+          "y": 7.23,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Customs desk",
+      "district": "Docks",
+      "variant": 2,
+      "floor": "Concrete slabs",
+      "wall": "Blue paneling",
+      "doors": [
+        29,
+        null,
+        10,
+        26
+      ],
+      "items": [
+        {
+          "model": "desk",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 2
+        },
+        {
+          "model": "files",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "rope",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Ferry ramp",
+      "district": "Docks",
+      "variant": 3,
+      "floor": "Pier decking",
+      "wall": "Open air",
+      "doors": [
+        31,
+        28,
+        null,
+        27
+      ],
+      "items": [
+        {
+          "model": "ramp",
+          "x": 4.1,
+          "y": 7.23,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "rope",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 2
+        },
+        {
+          "model": "bollard",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Net loft",
+      "district": "Docks",
+      "variant": 4,
+      "floor": "Concrete slabs",
+      "wall": "Warm plaster",
+      "doors": [
+        null,
+        27,
+        null,
+        null
+      ],
+      "items": [
+        {
+          "model": "rack",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "rope",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 2
+        },
+        {
+          "model": "cargo_net",
+          "x": 4.1,
+          "y": 1.62,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "barrel",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Factory",
+      "district": "Factory",
+      "variant": 0,
+      "floor": "Concrete slabs",
+      "wall": "Slate paneling",
+      "doors": [
+        32,
+        29,
+        33,
+        null
+      ],
+      "items": [
+        {
+          "model": "machine",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "machine",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "pipe",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Machine floor",
+      "district": "Factory",
+      "variant": 1,
+      "floor": "Concrete slabs",
+      "wall": "Blue paneling",
+      "doors": [
+        null,
+        31,
+        34,
+        null
+      ],
+      "items": [
+        {
+          "model": "machine",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "machine",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 2
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "meter",
+          "x": 7.17,
+          "y": 4.08,
+          "rotation": 1,
+          "weight": 9
+        },
+        {
+          "model": "toolbench",
+          "x": 4.1,
+          "y": 1.62,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Foreman office",
+      "district": "Factory",
+      "variant": 2,
+      "floor": "Concrete slabs",
+      "wall": "Plum paneling",
+      "doors": [
+        34,
+        null,
+        null,
+        31
+      ],
+      "items": [
+        {
+          "model": "desk",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bell",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Boiler room",
+      "district": "Factory",
+      "variant": 3,
+      "floor": "Concrete slabs",
+      "wall": "Warm plaster",
+      "doors": [
+        35,
+        33,
+        null,
+        32
+      ],
+      "items": [
+        {
+          "model": "boiler",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "pipe",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 2
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "meter",
+          "x": 6.47,
+          "y": 6.15,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "valve",
+          "x": 1.55,
+          "y": 4.15,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Cemetery",
+      "district": "Cemetery",
+      "variant": 0,
+      "floor": "Grass",
+      "wall": "Open air",
+      "doors": [
+        36,
+        34,
+        37,
+        null
+      ],
+      "items": [
+        {
+          "model": "grave",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "grave",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "tree",
+          "x": 6.47,
+          "y": 6.15,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 2.45,
+          "y": 6.15,
+          "rotation": 1,
+          "weight": 9
+        },
+        {
+          "model": "flowers",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "grave",
+          "x": 7.17,
+          "y": 4.08,
+          "rotation": 1,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Iron gates",
+      "district": "Cemetery",
+      "variant": 1,
+      "floor": "Grass",
+      "wall": "Open air",
+      "doors": [
+        null,
+        35,
+        38,
+        null
+      ],
+      "items": [
+        {
+          "model": "bars",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "grave",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "tree",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "flowers",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 1.55,
+          "y": 4.15,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Chapel walk",
+      "district": "Cemetery",
+      "variant": 2,
+      "floor": "Street paving",
+      "wall": "Open air",
+      "doors": [
+        38,
+        null,
+        null,
+        35
+      ],
+      "items": [
+        {
+          "model": "pew",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lectern",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Caretaker shed",
+      "district": "Cemetery",
+      "variant": 3,
+      "floor": "Oak boards",
+      "wall": "Green paneling",
+      "doors": [
+        39,
+        37,
+        null,
+        36
+      ],
+      "items": [
+        {
+          "model": "rack",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 2
+        },
+        {
+          "model": "bench",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Mansion",
+      "district": "Mansion",
+      "variant": 0,
+      "floor": "Oak boards",
+      "wall": "Plum paneling",
+      "doors": [
+        40,
+        38,
+        41,
+        70
+      ],
+      "items": [
+        {
+          "model": "stair",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "sofa",
+          "x": 7.83,
+          "y": 7.68,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "painting",
+          "x": -1.18,
+          "y": 0.03,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "table",
+          "x": 4.1,
+          "y": 3.8,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Grand stair",
+      "district": "Mansion",
+      "variant": 1,
+      "floor": "Oak boards",
+      "wall": "Warm plaster",
+      "doors": [
+        null,
+        39,
+        42,
+        null
+      ],
+      "items": [
+        {
+          "model": "stair",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "banister",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "banister",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 6.47,
+          "y": 6.15,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Picture gallery",
+      "district": "Mansion",
+      "variant": 2,
+      "floor": "Oak boards",
+      "wall": "Green paneling",
+      "doors": [
+        42,
+        null,
+        null,
+        39
+      ],
+      "items": [
+        {
+          "model": "painting",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "painting",
+          "x": 2.05,
+          "y": 2.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "painting",
+          "x": 7.17,
+          "y": 4.08,
+          "rotation": 1,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "East terrace",
+      "district": "Mansion",
+      "variant": 3,
+      "floor": "Grass",
+      "wall": "Open air",
+      "doors": [
+        43,
+        41,
+        null,
+        40
+      ],
+      "items": [
+        {
+          "model": "tree",
+          "x": 2.05,
+          "y": 2.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "flowers",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "flowers",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 4.1,
+          "y": 7.23,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Theatre",
+      "district": "Theatre",
+      "variant": 0,
+      "floor": "Oak boards",
+      "wall": "Warm plaster",
+      "doors": [
+        44,
+        42,
+        45,
+        null
+      ],
+      "items": [
+        {
+          "model": "stage",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "pew",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "pew",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "ticket",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Box office",
+      "district": "Theatre",
+      "variant": 1,
+      "floor": "Oak boards",
+      "wall": "Green paneling",
+      "doors": [
+        47,
+        43,
+        46,
+        null
+      ],
+      "items": [
+        {
+          "model": "counter",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Orchestra pit",
+      "district": "Theatre",
+      "variant": 2,
+      "floor": "Oak boards",
+      "wall": "Slate paneling",
+      "doors": [
+        46,
+        null,
+        90,
+        43
+      ],
+      "items": [
+        {
+          "model": "stage",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "pew",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Costume room",
+      "district": "Theatre",
+      "variant": 3,
+      "floor": "Oak boards",
+      "wall": "Blue paneling",
+      "doors": [
+        48,
+        45,
+        null,
+        44
+      ],
+      "items": [
+        {
+          "model": "wardrobe",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "mirror",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "stool",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 2
+        },
+        {
+          "model": "screen",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "luggage",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Projection booth",
+      "district": "Theatre",
+      "variant": 4,
+      "floor": "Oak boards",
+      "wall": "Plum paneling",
+      "doors": [
+        null,
+        44,
+        null,
+        null
+      ],
+      "items": [
+        {
+          "model": "projector",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "reels",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "reels",
+          "x": 2.05,
+          "y": 2.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "stool",
+          "x": 1.55,
+          "y": 4.15,
+          "rotation": 3,
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Alleys",
+      "district": "Alleys",
+      "variant": 0,
+      "floor": "Street paving",
+      "wall": "Open air",
+      "doors": [
+        49,
+        46,
+        50,
+        null
+      ],
+      "items": [
+        {
+          "model": "brick",
+          "x": 1.55,
+          "y": 4.15,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "bin",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 5
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "bin",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 6.23,
+          "y": 2.4,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Coal passage",
+      "district": "Alleys",
+      "variant": 1,
+      "floor": "Street paving",
+      "wall": "Open air",
+      "doors": [
+        null,
+        48,
+        51,
+        null
+      ],
+      "items": [
+        {
+          "model": "brick",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bin",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 5
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bin",
+          "x": 6.47,
+          "y": 6.15,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 6.23,
+          "y": 2.4,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Fire escape",
+      "district": "Alleys",
+      "variant": 2,
+      "floor": "Street paving",
+      "wall": "Open air",
+      "doors": [
+        51,
+        null,
+        null,
+        48
+      ],
+      "items": [
+        {
+          "model": "stair",
+          "x": -0.76,
+          "y": 3.24,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "banister",
+          "x": -1.22,
+          "y": 0.04,
+          "rotation": 1,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "banister",
+          "x": -1.12,
+          "y": 7.47,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.17,
+          "y": 4.08,
+          "rotation": 1,
+          "weight": 9
+        }
+      ],
+      "size": [
+        9,
+        11
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Blind court",
+      "district": "Alleys",
+      "variant": 3,
+      "floor": "Street paving",
+      "wall": "Open air",
+      "doors": [
+        52,
+        50,
+        null,
+        49
+      ],
+      "items": [
+        {
+          "model": "brick",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "bin",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 5
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "bin",
+          "x": 6.3,
+          "y": 2.81,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 4.25,
+          "y": 7.0,
+          "rotation": 1,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Apartment",
+      "district": "Apartment",
+      "variant": 0,
+      "floor": "Oak boards",
+      "wall": "Slate paneling",
+      "doors": [
+        53,
+        51,
+        54,
+        null
+      ],
+      "items": [
+        {
+          "model": "sofa",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "radio",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "table",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Front parlour",
+      "district": "Apartment",
+      "variant": 1,
+      "floor": "Oak boards",
+      "wall": "Blue paneling",
+      "doors": [
+        null,
+        52,
+        55,
+        null
+      ],
+      "items": [
+        {
+          "model": "sofa",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "table",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "radio",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Boarding room",
+      "district": "Apartment",
+      "variant": 2,
+      "floor": "Oak boards",
+      "wall": "Plum paneling",
+      "doors": [
+        55,
+        null,
+        null,
+        52
+      ],
+      "items": [
+        {
+          "model": "bed",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "wardrobe",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "radio",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "luggage",
+          "x": 6.23,
+          "y": 2.4,
+          "rotation": 3,
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Landlady kitchen",
+      "district": "Apartment",
+      "variant": 3,
+      "floor": "Oak boards",
+      "wall": "Warm plaster",
+      "doors": [
+        56,
+        54,
+        null,
+        53
+      ],
+      "items": [
+        {
+          "model": "range",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "sink",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "table",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "icebox",
+          "x": 4.1,
+          "y": 7.23,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "prep",
+          "x": 6.23,
+          "y": 2.4,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Police station",
+      "district": "Police station",
+      "variant": 0,
+      "floor": "Ceramic tile",
+      "wall": "Blue paneling",
+      "doors": [
+        57,
+        55,
+        58,
+        null
+      ],
+      "items": [
+        {
+          "model": "counter",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "files",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Booking desk",
+      "district": "Police station",
+      "variant": 1,
+      "floor": "Ceramic tile",
+      "wall": "Plum paneling",
+      "doors": [
+        null,
+        56,
+        59,
+        null
+      ],
+      "items": [
+        {
+          "model": "counter",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "files",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "desk",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Holding cells",
+      "district": "Police station",
+      "variant": 2,
+      "floor": "Ceramic tile",
+      "wall": "Warm plaster",
+      "doors": [
+        59,
+        null,
+        null,
+        56
+      ],
+      "items": [
+        {
+          "model": "bars",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bed",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bars",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "stool",
+          "x": 2.05,
+          "y": 2.03,
+          "rotation": 0,
+          "weight": 2
+        },
+        {
+          "model": "bin",
+          "x": 4.1,
+          "y": 1.62,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Watch room",
+      "district": "Police station",
+      "variant": 3,
+      "floor": "Ceramic tile",
+      "wall": "Green paneling",
+      "doors": [
+        60,
+        58,
+        null,
+        57
+      ],
+      "items": [
+        {
+          "model": "desk",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bell",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "City hall",
+      "district": "City hall",
+      "variant": 0,
+      "floor": "Ceramic tile",
+      "wall": "Plum paneling",
+      "doors": [
+        61,
+        59,
+        62,
+        null
+      ],
+      "items": [
+        {
+          "model": "lectern",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "counter",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "files",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Permit counter",
+      "district": "City hall",
+      "variant": 1,
+      "floor": "Ceramic tile",
+      "wall": "Warm plaster",
+      "doors": [
+        null,
+        60,
+        63,
+        8
+      ],
+      "items": [
+        {
+          "model": "counter",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "files",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "desk",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "paytray",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "papers",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Council chamber",
+      "district": "City hall",
+      "variant": 2,
+      "floor": "Ceramic tile",
+      "wall": "Green paneling",
+      "doors": [
+        63,
+        null,
+        73,
+        60
+      ],
+      "items": [
+        {
+          "model": "table",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "chair",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lectern",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "papers",
+          "x": 6.47,
+          "y": 6.15,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "chair",
+          "x": 4.1,
+          "y": 7.23,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Survey room",
+      "district": "City hall",
+      "variant": 3,
+      "floor": "Ceramic tile",
+      "wall": "Slate paneling",
+      "doors": [
+        64,
+        62,
+        null,
+        61
+      ],
+      "items": [
+        {
+          "model": "files",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "desk",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "files",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Riverside park",
+      "district": "Riverside park",
+      "variant": 0,
+      "floor": "Grass",
+      "wall": "Open air",
+      "doors": [
+        65,
+        63,
+        66,
+        null
+      ],
+      "items": [
+        {
+          "model": "fountain",
+          "x": 2.05,
+          "y": 2.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 2.45,
+          "y": 6.15,
+          "rotation": 1,
+          "weight": 9
+        },
+        {
+          "model": "tree",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "flowers",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "flowers",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 6.47,
+          "y": 6.15,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Bandstand walk",
+      "district": "Riverside park",
+      "variant": 1,
+      "floor": "Grass",
+      "wall": "Open air",
+      "doors": [
+        null,
+        64,
+        67,
+        null
+      ],
+      "items": [
+        {
+          "model": "tree",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "flowers",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "flowers",
+          "x": 4.1,
+          "y": 7.23,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 7.17,
+          "y": 4.08,
+          "rotation": 1,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Gazebo",
+      "district": "Riverside park",
+      "variant": 2,
+      "floor": "Grass",
+      "wall": "Open air",
+      "doors": [
+        67,
+        null,
+        null,
+        64
+      ],
+      "items": [
+        {
+          "model": "gazebo",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "flowers",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "flowers",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 2.05,
+          "y": 2.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Fountain terrace",
+      "district": "Riverside park",
+      "variant": 3,
+      "floor": "Grass",
+      "wall": "Open air",
+      "doors": [
+        68,
+        66,
+        null,
+        65
+      ],
+      "items": [
+        {
+          "model": "fountain",
+          "x": 6.23,
+          "y": 2.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "flowers",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 1.55,
+          "y": 4.15,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Grand Hotel",
+      "district": "Grand Hotel",
+      "variant": 0,
+      "floor": "Oak boards",
+      "wall": "Green paneling",
+      "doors": [
+        69,
+        67,
+        70,
+        9
+      ],
+      "items": [
+        {
+          "model": "counter",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "sofa",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "luggage",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 2
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Bell desk",
+      "district": "Grand Hotel",
+      "variant": 1,
+      "floor": "Oak boards",
+      "wall": "Slate paneling",
+      "doors": [
+        72,
+        68,
+        71,
+        null
+      ],
+      "items": [
+        {
+          "model": "desk",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bell",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "sofa",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "luggage",
+          "x": 6.47,
+          "y": 6.15,
+          "rotation": 2,
+          "weight": 2
+        },
+        {
+          "model": "bell",
+          "x": 7.17,
+          "y": 4.08,
+          "rotation": 1,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Palm court",
+      "district": "Grand Hotel",
+      "variant": 2,
+      "floor": "Grass",
+      "wall": "Open air",
+      "doors": [
+        71,
+        null,
+        39,
+        68
+      ],
+      "items": [
+        {
+          "model": "tree",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "flowers",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "flowers",
+          "x": 6.47,
+          "y": 6.15,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 2.45,
+          "y": 6.15,
+          "rotation": 1,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "name": "Room 104",
+      "district": "Grand Hotel",
+      "variant": 3,
+      "floor": "Oak boards",
+      "wall": "Plum paneling",
+      "doors": [
+        73,
+        70,
+        null,
+        69
+      ],
+      "items": [
+        {
+          "model": "bed",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "wardrobe",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "radio",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "luggage",
+          "x": 4.1,
+          "y": 1.62,
+          "rotation": 0,
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "name": "Service lift",
+      "district": "Grand Hotel",
+      "variant": 4,
+      "floor": "Oak boards",
+      "wall": "Warm plaster",
+      "doors": [
+        null,
+        69,
+        null,
+        null
+      ],
+      "items": [
+        {
+          "model": "lift",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "bench",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "name": "Bank",
+      "district": "Bank",
+      "variant": 0,
+      "floor": "Ceramic tile",
+      "wall": "Slate paneling",
+      "doors": [
+        74,
+        71,
+        75,
+        62
+      ],
+      "items": [
+        {
+          "model": "counter",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "safe",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "desk",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "files",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "name": "Teller gallery",
+      "district": "Bank",
+      "variant": 1,
+      "floor": "Ceramic tile",
+      "wall": "Blue paneling",
+      "doors": [
+        null,
+        73,
+        76,
+        null
+      ],
+      "items": [
+        {
+          "model": "counter",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "safe",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "desk",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "paytray",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "name": "Manager office",
+      "district": "Bank",
+      "variant": 2,
+      "floor": "Ceramic tile",
+      "wall": "Plum paneling",
+      "doors": [
+        76,
+        null,
+        null,
+        73
+      ],
+      "items": [
+        {
+          "model": "files",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "desk",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "files",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "name": "Deposit hall",
+      "district": "Bank",
+      "variant": 3,
+      "floor": "Ceramic tile",
+      "wall": "Warm plaster",
+      "doors": [
+        77,
+        75,
+        null,
+        74
+      ],
+      "items": [
+        {
+          "model": "safe",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "chest",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "desk",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "chest",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "name": "Courthouse",
+      "district": "Courthouse",
+      "variant": 0,
+      "floor": "Ceramic tile",
+      "wall": "Blue paneling",
+      "doors": [
+        78,
+        76,
+        79,
+        null
+      ],
+      "items": [
+        {
+          "model": "lectern",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "pew",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bars",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "desk",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "name": "Clerk desk",
+      "district": "Courthouse",
+      "variant": 1,
+      "floor": "Ceramic tile",
+      "wall": "Plum paneling",
+      "doors": [
+        null,
+        77,
+        80,
+        null
+      ],
+      "items": [
+        {
+          "model": "counter",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "files",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "desk",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "name": "Courtroom",
+      "district": "Courthouse",
+      "variant": 2,
+      "floor": "Ceramic tile",
+      "wall": "Warm plaster",
+      "doors": [
+        80,
+        null,
+        null,
+        77
+      ],
+      "items": [
+        {
+          "model": "lectern",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "pew",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bars",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "name": "Juror hall",
+      "district": "Courthouse",
+      "variant": 3,
+      "floor": "Ceramic tile",
+      "wall": "Green paneling",
+      "doors": [
+        81,
+        79,
+        null,
+        78
+      ],
+      "items": [
+        {
+          "model": "table",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "chair",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lectern",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "papers",
+          "x": 4.1,
+          "y": 1.62,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "chair",
+          "x": 6.23,
+          "y": 2.4,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "name": "Warehouse district",
+      "district": "Warehouse district",
+      "variant": 0,
+      "floor": "Concrete slabs",
+      "wall": "Plum paneling",
+      "doors": [
+        82,
+        80,
+        83,
+        13
+      ],
+      "items": [
+        {
+          "model": "crate",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 2
+        },
+        {
+          "model": "rack",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "barrel",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "name": "Packing floor",
+      "district": "Warehouse district",
+      "variant": 1,
+      "floor": "Concrete slabs",
+      "wall": "Warm plaster",
+      "doors": [
+        85,
+        81,
+        84,
+        null
+      ],
+      "items": [
+        {
+          "model": "crate",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 2
+        },
+        {
+          "model": "rack",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "cargo_net",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 4.1,
+          "y": 7.23,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "name": "Dispatch office",
+      "district": "Warehouse district",
+      "variant": 2,
+      "floor": "Concrete slabs",
+      "wall": "Green paneling",
+      "doors": [
+        84,
+        null,
+        null,
+        81
+      ],
+      "items": [
+        {
+          "model": "desk",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bell",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "name": "Locker 17",
+      "district": "Warehouse district",
+      "variant": 3,
+      "floor": "Concrete slabs",
+      "wall": "Slate paneling",
+      "doors": [
+        86,
+        83,
+        null,
+        82
+      ],
+      "items": [
+        {
+          "model": "locker",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "locker",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 2
+        },
+        {
+          "model": "bench",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "cargo_net",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "name": "Crate yard",
+      "district": "Warehouse district",
+      "variant": 4,
+      "floor": "Pier decking",
+      "wall": "Open air",
+      "doors": [
+        null,
+        82,
+        null,
+        null
+      ],
+      "items": [
+        {
+          "model": "crate",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 2
+        },
+        {
+          "model": "rope",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "barrel",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bollard",
+          "x": 6.47,
+          "y": 6.15,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "rope",
+          "x": 2.05,
+          "y": 2.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "name": "St. Mary's Hospital",
+      "district": "St. Mary's Hospital",
+      "variant": 0,
+      "floor": "Ceramic tile",
+      "wall": "Warm plaster",
+      "doors": [
+        87,
+        84,
+        88,
+        null
+      ],
+      "items": [
+        {
+          "model": "counter",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "screen",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "bed",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "name": "Receiving ward",
+      "district": "St. Mary's Hospital",
+      "variant": 1,
+      "floor": "Ceramic tile",
+      "wall": "Green paneling",
+      "doors": [
+        null,
+        86,
+        89,
+        null
+      ],
+      "items": [
+        {
+          "model": "bed",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "screen",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "trolley",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "screen",
+          "x": 1.55,
+          "y": 4.15,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "name": "Nurses station",
+      "district": "St. Mary's Hospital",
+      "variant": 2,
+      "floor": "Ceramic tile",
+      "wall": "Slate paneling",
+      "doors": [
+        89,
+        null,
+        null,
+        86
+      ],
+      "items": [
+        {
+          "model": "counter",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "files",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "desk",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "name": "Night pharmacy",
+      "district": "St. Mary's Hospital",
+      "variant": 3,
+      "floor": "Ceramic tile",
+      "wall": "Blue paneling",
+      "doors": [
+        90,
+        88,
+        null,
+        87
+      ],
+      "items": [
+        {
+          "model": "bottles",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "counter",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "trolley",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "bottles",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "name": "Riverton Post",
+      "district": "Riverton Post",
+      "variant": 0,
+      "floor": "Concrete slabs",
+      "wall": "Green paneling",
+      "doors": [
+        91,
+        89,
+        92,
+        45
+      ],
+      "items": [
+        {
+          "model": "press",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "desk",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "papers",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "files",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "ink_table",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "radio",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "name": "City desk",
+      "district": "Riverton Post",
+      "variant": 1,
+      "floor": "Concrete slabs",
+      "wall": "Slate paneling",
+      "doors": [
+        94,
+        90,
+        93,
+        null
+      ],
+      "items": [
+        {
+          "model": "desk",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "bell",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "name": "Photo lab",
+      "district": "Riverton Post",
+      "variant": 2,
+      "floor": "Concrete slabs",
+      "wall": "Blue paneling",
+      "doors": [
+        93,
+        null,
+        null,
+        90
+      ],
+      "items": [
+        {
+          "model": "camera",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "reels",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "sink",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "darkroom",
+          "x": 1.55,
+          "y": 4.15,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        }
+      ],
+      "size": [
+        11,
+        9
+      ]
+    },
+    {
+      "id": 93,
+      "name": "Print floor",
+      "district": "Riverton Post",
+      "variant": 3,
+      "floor": "Concrete slabs",
+      "wall": "Plum paneling",
+      "doors": [
+        95,
+        92,
+        null,
+        91
+      ],
+      "items": [
+        {
+          "model": "press",
+          "x": 0.32,
+          "y": 2.5,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "papers",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "desk",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "ink_table",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "papers",
+          "x": 2.45,
+          "y": 6.15,
+          "rotation": 1,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "name": "Copy room",
+      "district": "Riverton Post",
+      "variant": 4,
+      "floor": "Concrete slabs",
+      "wall": "Warm plaster",
+      "doors": [
+        null,
+        91,
+        null,
+        null
+      ],
+      "items": [
+        {
+          "model": "files",
+          "x": -0.2,
+          "y": -0.78,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "desk",
+          "x": 3.64,
+          "y": 1.88,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "files",
+          "x": -0.83,
+          "y": 7.49,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.15,
+          "y": -0.39,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "name": "Chinatown",
+      "district": "Chinatown",
+      "variant": 0,
+      "floor": "Street paving",
+      "wall": "Open air",
+      "doors": [
+        96,
+        93,
+        97,
+        null
+      ],
+      "items": [
+        {
+          "model": "awning",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lantern",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 2
+        },
+        {
+          "model": "bench",
+          "x": 4.17,
+          "y": 2.45,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "name": "Lantern court",
+      "district": "Chinatown",
+      "variant": 1,
+      "floor": "Street paving",
+      "wall": "Open air",
+      "doors": [
+        99,
+        95,
+        98,
+        null
+      ],
+      "items": [
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "brick",
+          "x": 4.1,
+          "y": 7.23,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "bin",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 5
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "name": "Herbalist shop",
+      "district": "Chinatown",
+      "variant": 2,
+      "floor": "Oak boards",
+      "wall": "Plum paneling",
+      "doors": [
+        98,
+        null,
+        5,
+        95
+      ],
+      "items": [
+        {
+          "model": "counter",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "bottles",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "rack",
+          "x": 0.08,
+          "y": 4.4,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lantern",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "produce",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "cabinet",
+          "x": 6.2,
+          "y": 0.12,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "name": "Tea house",
+      "district": "Chinatown",
+      "variant": 3,
+      "floor": "Oak boards",
+      "wall": "Warm plaster",
+      "doors": [
+        null,
+        97,
+        null,
+        96
+      ],
+      "items": [
+        {
+          "model": "sofa",
+          "x": 7.8,
+          "y": 7.7,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "table",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lamp",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "name": "Night market",
+      "district": "Chinatown",
+      "variant": 4,
+      "floor": "Street paving",
+      "wall": "Open air",
+      "doors": [
+        null,
+        96,
+        null,
+        null
+      ],
+      "items": [
+        {
+          "model": "awning",
+          "x": 3.8,
+          "y": 0.1,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "counter",
+          "x": 7.65,
+          "y": 0.03,
+          "rotation": 0,
+          "weight": 9
+        },
+        {
+          "model": "lantern",
+          "x": 0.05,
+          "y": 7.65,
+          "rotation": 3,
+          "weight": 9
+        },
+        {
+          "model": "crate",
+          "x": 0.2,
+          "y": 0.05,
+          "rotation": 0,
+          "weight": 2
+        },
+        {
+          "model": "produce",
+          "x": 8.12,
+          "y": 8.87,
+          "rotation": 2,
+          "weight": 9
+        },
+        {
+          "model": "produce",
+          "x": 2.47,
+          "y": 8.66,
+          "rotation": 2,
+          "weight": 9
+        }
+      ]
+    }
+  ],
+  "clues": [
+    {
+      "id": 0,
+      "name": "Nora's statement",
+      "note": "Nora named Voss as the paymaster.",
+      "icon": "letter",
+      "room": 1,
+      "tile": null,
+      "required": true,
+      "lock": "None"
+    },
+    {
+      "id": 1,
+      "name": "Payoff ledger",
+      "note": "The ledger lists Voss's bribes.",
+      "icon": "ledger",
+      "room": 3,
+      "tile": null,
+      "required": true,
+      "lock": "None"
+    },
+    {
+      "id": 2,
+      "name": "Cabinet contract",
+      "note": "Voss signed the shipping contract.",
+      "icon": "contract",
+      "room": 4,
+      "tile": null,
+      "required": true,
+      "lock": "Pistol"
+    },
+    {
+      "id": 3,
+      "name": "Hotel register",
+      "note": "The register gives Voss's alias.",
+      "icon": "register",
+      "room": 68,
+      "tile": null,
+      "required": true,
+      "lock": "None"
+    },
+    {
+      "id": 4,
+      "name": "Parcel ticket",
+      "note": "The parcel ticket points to the docks.",
+      "icon": "ticket",
+      "room": 28,
+      "tile": null,
+      "required": true,
+      "lock": "None"
+    },
+    {
+      "id": 5,
+      "name": "Customs stamp",
+      "note": "The stamp matches a forged permit.",
+      "icon": "stamp",
+      "room": 61,
+      "tile": null,
+      "required": true,
+      "lock": "None"
+    },
+    {
+      "id": 6,
+      "name": "Brass key",
+      "note": "The brass key opens Locker 17.",
+      "icon": "key",
+      "room": 10,
+      "tile": null,
+      "required": true,
+      "lock": "None"
+    },
+    {
+      "id": 7,
+      "name": "Smuggling manifest",
+      "note": "The manifest ties Voss to the cargo.",
+      "icon": "manifest",
+      "room": 84,
+      "tile": null,
+      "required": true,
+      "lock": "Brass key"
+    },
+    {
+      "id": 8,
+      "name": "Telephone slip",
+      "note": "A midnight call came from the docks.",
+      "icon": "telephone",
+      "room": 2,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 9,
+      "name": "Photograph",
+      "note": "Voss is pictured beside the ferry ramp.",
+      "icon": "photo",
+      "room": 7,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 10,
+      "name": "Cafe matchbook",
+      "note": "The club number is inside the cover.",
+      "icon": "matches",
+      "room": 9,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 11,
+      "name": "Train timetable",
+      "note": "The late train has been circled.",
+      "icon": "timetable",
+      "room": 12,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 12,
+      "name": "Torn page",
+      "note": "The missing name begins with a V.",
+      "icon": "page",
+      "room": 14,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 13,
+      "name": "Cab receipt",
+      "note": "A cab took Nora to the riverside.",
+      "icon": "receipt",
+      "room": 16,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 14,
+      "name": "Black glove",
+      "note": "Grease on the glove matches the lift.",
+      "icon": "glove",
+      "room": 18,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 15,
+      "name": "Watch fob",
+      "note": "The fob bears the hotel crest.",
+      "icon": "fob",
+      "room": 21,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 16,
+      "name": "Calling card",
+      "note": "Voss used this card to introduce himself.",
+      "icon": "card",
+      "room": 23,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 17,
+      "name": "Bottle label",
+      "note": "The label hides a customs number.",
+      "icon": "bottle",
+      "room": 25,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 18,
+      "name": "Club token",
+      "note": "This token paid for the private booth.",
+      "icon": "token",
+      "room": 27,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 19,
+      "name": "Piano program",
+      "note": "A tune is marked as the signal.",
+      "icon": "program",
+      "room": 30,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 20,
+      "name": "Telegram",
+      "note": "A wire orders a shipment held overnight.",
+      "icon": "wire",
+      "room": 32,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 21,
+      "name": "Locker tag",
+      "note": "Someone filed off the locker number.",
+      "icon": "tag",
+      "room": 34,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 22,
+      "name": "Ring",
+      "note": "A crest links the ring to the mansion.",
+      "icon": "ring",
+      "room": 37,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 23,
+      "name": "Train ticket",
+      "note": "The last leg was bought under an alias.",
+      "icon": "rail",
+      "room": 39,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 24,
+      "name": "Pocket watch",
+      "note": "The watch stopped just before midnight.",
+      "icon": "watch",
+      "room": 41,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 25,
+      "name": "Pipe",
+      "note": "The pipe smells of dockside tobacco.",
+      "icon": "pipe",
+      "room": 43,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 26,
+      "name": "Cufflink",
+      "note": "The cufflink matches the one in the photo.",
+      "icon": "cuff",
+      "room": 45,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 27,
+      "name": "Wax seal",
+      "note": "The wax carries a private office crest.",
+      "icon": "wax",
+      "room": 47,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 28,
+      "name": "Ribbon",
+      "note": "Nora tied a note to this red ribbon.",
+      "icon": "ribbon",
+      "room": 49,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 29,
+      "name": "Map fragment",
+      "note": "The sketch shows a route under the bridge.",
+      "icon": "map",
+      "room": 52,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 30,
+      "name": "Signal flag",
+      "note": "A blue flag signalled the waiting boat.",
+      "icon": "flag",
+      "room": 54,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 31,
+      "name": "Ferry pass",
+      "note": "The pass was issued for a single crossing.",
+      "icon": "pass",
+      "room": 56,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 32,
+      "name": "Crate stencil",
+      "note": "This mark appears on two missing crates.",
+      "icon": "stencil",
+      "room": 58,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 33,
+      "name": "Film reel",
+      "note": "The reel records a late delivery.",
+      "icon": "reel",
+      "room": 60,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 34,
+      "name": "Camera negative",
+      "note": "The negative shows a second driver.",
+      "icon": "negative",
+      "room": 63,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 35,
+      "name": "Postcard",
+      "note": "The note on the back gives a meeting time.",
+      "icon": "postcard",
+      "room": 65,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 36,
+      "name": "Bank draft",
+      "note": "Funds were drawn under a false name.",
+      "icon": "draft",
+      "room": 69,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 37,
+      "name": "Silver coin",
+      "note": "The coin was a recognition signal.",
+      "icon": "coin",
+      "room": 71,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 38,
+      "name": "Court summons",
+      "note": "The hearing was moved without notice.",
+      "icon": "summons",
+      "room": 73,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 39,
+      "name": "Hotel room key",
+      "note": "A second key was cut for Room 104.",
+      "icon": "hotelkey",
+      "room": 75,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 40,
+      "name": "Appointment book",
+      "note": "A meeting with Voss was crossed out.",
+      "icon": "agenda",
+      "room": 77,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 41,
+      "name": "Paint chip",
+      "note": "The paint matches the warehouse door.",
+      "icon": "chip",
+      "room": 79,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 42,
+      "name": "Railway pin",
+      "note": "The pin belongs to a baggage clerk.",
+      "icon": "pin",
+      "room": 81,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 43,
+      "name": "Lost button",
+      "note": "Thread still clings to the coat button.",
+      "icon": "button",
+      "room": 85,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 44,
+      "name": "Pocket compass",
+      "note": "A dock number is engraved on the compass.",
+      "icon": "compass",
+      "room": 87,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 45,
+      "name": "Pharmacy label",
+      "note": "The prescription uses an alias.",
+      "icon": "rx",
+      "room": 89,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 46,
+      "name": "Press galley",
+      "note": "The editor struck Voss from the story.",
+      "icon": "galley",
+      "room": 91,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 47,
+      "name": "Market tally",
+      "note": "The stall recorded a payment at closing.",
+      "icon": "tally",
+      "room": 93,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 48,
+      "name": "Hearing transcript",
+      "note": "A witness confirms Nora's description.",
+      "icon": "transcript",
+      "room": 95,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    },
+    {
+      "id": 49,
+      "name": "Coded notebook",
+      "note": "The code reveals a warehouse address.",
+      "icon": "code",
+      "room": 97,
+      "tile": null,
+      "required": false,
+      "lock": "None"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+
+game_dir=$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)
+emulator=${JNEXT:-jnext}
+
+if [ -z "${JNEXT:-}" ] && ! command -v "$emulator" >/dev/null 2>&1 &&
+    [ -x /tmp/movie-jnext/usr/bin/jnext ]; then
+    emulator=/tmp/movie-jnext/usr/bin/jnext
+fi
+
+exec "$emulator" --no-sdcard --machine next --load "$game_dir/LA-PI-Story.nex" \
+    --esxdos-stub-root "$game_dir" --esxdos-stub-writable "$@"
